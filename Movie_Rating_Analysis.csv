@@ -1,0 +1,551 @@
+MovieID,Title,Language,Genre,Director,ReleaseYear,Rating,Budget(Cr.),BoxOffice(Cr.)
+MOV0001,Royal Echoes,Telugu,Thriller,Sanjay Leela Bhansali,2000,7.5,5.0,4.18
+MOV0002,Hidden Kingdom,Bengali,Sci-Fi,Jeethu Joseph,2018,7.3,9.32,3.28
+MOV0003,The Blazing Oath Returns,Malayalam,Thriller,Nag Ashwin,2015,7.0,3.47,2.58
+MOV0004,The Shattered Empire,Tamil,Thriller,Gautham Vasudev Menon,2013,3.7,26.2,8.53
+MOV0005,The Hidden Rebellion: Chapter 2,Hindi,Horror,Prashanth Neel,2020,4.4,29.81,55.1
+MOV0006,Broken Crown Returns,Hindi,Drama,Zoya Akhtar,2015,8.6,75.92,26.08
+MOV0007,Forgotten Crossroads: The Beginning,Hindi,Action,Mani Ratnam,2004,8.8,32.28,52.79
+MOV0008,Silent Pulse,English,Action,Imtiaz Ali,2008,6.5,121.61,240.23
+MOV0009,The Midnight Storm,Tamil,Romance,Prashanth Neel,2025,8.4,41.28,107.31
+MOV0010,The Final Journey,Malayalam,Comedy,Vetrimaaran,2001,5.3,21.44,52.82
+MOV0011,Lost Labyrinth: Reloaded,Hindi,Comedy,Mani Ratnam,2017,5.6,54.0,62.38
+MOV0012,Grand Empire: Untold Story,Bengali,Action,Ayan Mukerji,2005,5.2,2.0,2.36
+MOV0013,Distant Fortress,English,Action,Ayan Mukerji,2008,5.5,481.89,147.45
+MOV0014,Electric Miracle: Chapter 2,Hindi,Action,Prashanth Neel,2000,7.5,38.78,33.87
+MOV0015,Rising Crossroads II,Hindi,Drama,Karthik Subbaraj,2008,5.5,13.26,4.21
+MOV0016,Dark Shadow II,Hindi,Comedy,Mani Ratnam,2024,9.4,7.3,25.24
+MOV0017,Golden Sands II,Hindi,Drama,Mani Ratnam,2015,7.2,96.25,187.79
+MOV0018,Crimson Storm: Untold Story,Tamil,Thriller,Lokesh Kanagaraj,2012,8.0,38.87,87.73
+MOV0019,Rising Vengeance: Reloaded,Telugu,Horror,Shoojit Sircar,2008,7.2,29.75,26.09
+MOV0020,Blazing Storm,Hindi,Drama,Karthik Subbaraj,2020,8.2,18.0,18.32
+MOV0021,The Eternal Odyssey II,Tamil,Thriller,Nag Ashwin,2012,5.5,33.96,39.33
+MOV0022,The Crimson Storm Returns,Hindi,Romance,Vishal Bhardwaj,2008,8.5,16.11,21.15
+MOV0023,The Midnight Eclipse,Hindi,Drama,Zoya Akhtar,2010,6.8,,28.07
+MOV0024,Dark Frontier: Reloaded,Telugu,Comedy,Anurag Kashyap,2003,8.2,40.81,56.16
+MOV0025,Golden Chronicles: Chapter 2,Telugu,Sci-Fi,Sriram Raghavan,2001,4.7,15.92,8.14
+MOV0026,Midnight Chronicles: Untold Story,Kannada,Crime,Sanjay Leela Bhansali,2005,6.8,5.39,4.36
+MOV0027,The Distant Miracle: Untold Story,Hindi,Action,Rajkumar Hirani,2013,6.8,75.03,48.01
+MOV0028,Last Kingdom Returns,Tamil,Crime,Christopher Nolan,2003,5.8,31.66,46.64
+MOV0029,Shadow Crossroads: Rise,Tamil,Thriller,Zoya Akhtar,2005,7.0,17.05,69.7
+MOV0030,Crimson Labyrinth II,Hindi,Drama,Karthik Subbaraj,2018,8.6,24.17,48.7
+MOV0031,The Last Rebellion: Untold Story,Tamil,Thriller,Mani Ratnam,2005,5.7,14.03,17.35
+MOV0032,The Dark Sands,Hindi,Adventure,Zoya Akhtar,2001,7.9,31.28,79.98
+MOV0033,Eternal Frontier: Rise,Hindi,Thriller,Mani Ratnam,2017,5.1,67.15,76.34
+MOV0034,Crimson Fortress: Chapter 2,Bengali,Drama,Vishal Bhardwaj,2012,9.3,,13.21
+MOV0035,Secret Storm Returns,Bengali,Comedy,Rajkumar Hirani,2008,7.6,52.17,270.6
+MOV0036,Silent Shadow,Kannada,Drama,Denis Villeneuve,2022,8.8,13.4,17.56
+MOV0037,Brave Pulse: The Beginning,Hindi,Action,Vetrimaaran,2018,7.5,40.26,101.86
+MOV0038,Midnight Echoes: The Beginning,Hindi,Action,Zoya Akhtar,2012,,15.3,32.85
+MOV0039,Forgotten Horizon: The Beginning,Malayalam,Action,,2010,7.6,8.44,4.01
+MOV0040,Final Vengeance Returns,Telugu,Action,Sukumar,2000,6.4,17.08,17.43
+MOV0041,Burning Miracle: The Beginning,Hindi,Action,Vishal Bhardwaj,2023,4.5,5.26,4.0
+MOV0042,The Secret Dawn II,Telugu,Comedy,Sanjay Leela Bhansali,2021,7.2,75.8,128.56
+MOV0043,Distant Rebellion,Hindi,Action,Christopher Nolan,2006,5.6,21.44,27.13
+MOV0044,Endless Horizon,Marathi,Drama,Rajkumar Hirani,2024,5.2,5.86,8.86
+MOV0045,The Frozen Eclipse: The Beginning,Hindi,Horror,Karthik Subbaraj,2020,7.4,39.61,64.06
+MOV0046,Hidden Throne: Chapter 2,Malayalam,Thriller,Nag Ashwin,2014,,14.28,22.02
+MOV0047,Golden Oath: Untold Story,Hindi,Comedy,Lokesh Kanagaraj,2000,7.9,25.21,44.18
+MOV0048,The Final Odyssey,Tamil,Action,Sukumar,2011,5.6,33.04,17.74
+MOV0049,Endless Odyssey,Tamil,Action,Sanjay Leela Bhansali,2025,6.0,62.44,74.09
+MOV0050,Burning Dawn: Rise,Hindi,Action,Rishab Shetty,2006,8.1,24.38,74.5
+MOV0051,Distant Odyssey II,Bengali,Action,Ayan Mukerji,2014,7.0,12.33,37.69
+MOV0052,Crimson Shadow: Reloaded,Kannada,Drama,Lokesh Kanagaraj,2020,4.7,3.12,3.48
+MOV0053,The Secret Promise,Marathi,Action,Sanjay Leela Bhansali,2018,6.9,4.18,14.46
+MOV0054,Golden Journey,English,Action,Rishab Shetty,2024,8.5,931.21,2480.06
+MOV0055,The Hidden Crossroads II,Tamil,Action,Shoojit Sircar,2000,6.0,55.41,112.88
+MOV0056,The Fierce Miracle,Marathi,Thriller,Sanjay Leela Bhansali,2016,7.4,12.95,38.7
+MOV0057,The Frozen Empire: Reloaded,Hindi,Action,Shoojit Sircar,2016,5.5,128.93,112.72
+MOV0058,The Hidden Storm: Untold Story,Hindi,Drama,Prashanth Neel,2002,6.4,86.15,177.91
+MOV0059,Last Oath: Chapter 2,Hindi,Thriller,Ayan Mukerji,2011,8.0,16.79,16.77
+MOV0060,Hidden Frontier: Untold Story,Telugu,Comedy,Sukumar,2005,6.9,42.54,77.59
+MOV0061,Broken Echoes,Telugu,Action,Shoojit Sircar,2025,8.3,,21.85
+MOV0062,Rising Symphony: Rise,Hindi,Romance,Kabir Khan,2010,7.2,20.92,64.43
+MOV0063,The Shadow Empire,English,Comedy,Mani Ratnam,2002,9.4,,2500.0
+MOV0064,The Shadow Journey,Telugu,Action,Karthik Subbaraj,2007,4.6,43.25,65.6
+MOV0065,The Broken Odyssey: Untold Story,Hindi,Horror,Sukumar,2013,6.3,11.98,14.11
+MOV0066,The Eternal Storm: Untold Story,Tamil,Crime,Rajkumar Hirani,2013,5.2,32.02,23.64
+MOV0067,Distant Legacy: Untold Story,Hindi,Action,Sukumar,2009,5.3,14.47,11.53
+MOV0068,The Burning Odyssey,Kannada,Drama,Shoojit Sircar,2001,5.3,2.88,
+MOV0069,Brave Eclipse,Hindi,Romance,Shoojit Sircar,2013,6.8,65.56,28.72
+MOV0070,The Distant Pulse II,Punjabi,Romance,S. S. Rajamouli,2008,6.9,18.11,62.53
+MOV0071,Endless Conspiracy II,Kannada,,Lokesh Kanagaraj,2002,7.2,5.47,8.75
+MOV0072,Frozen Empire,Hindi,Action,Karthik Subbaraj,2020,5.1,40.75,27.87
+MOV0073,Fierce Oath Returns,Hindi,Drama,Kabir Khan,2025,6.2,77.61,18.35
+MOV0074,Endless Destiny II,Kannada,Thriller,Rishab Shetty,2007,5.3,11.51,10.71
+MOV0075,The Dark Crossroads Returns,Malayalam,Comedy,Sukumar,2015,7.8,4.33,6.73
+MOV0076,Midnight Empire,Malayalam,Drama,S. S. Rajamouli,2001,5.5,8.47,4.78
+MOV0077,The Secret Whisper Returns,Kannada,Thriller,Rishab Shetty,2005,6.3,25.25,20.48
+MOV0078,The Secret Legacy,Hindi,Romance,Zoya Akhtar,2020,7.3,40.85,63.84
+MOV0079,Golden Shadow II,Telugu,Action,Shoojit Sircar,2025,5.8,52.37,39.32
+MOV0080,Frozen Crossroads II,Hindi,Drama,Christopher Nolan,2024,7.5,44.27,106.6
+MOV0081,Dark Dawn,English,Comedy,Shoojit Sircar,2011,8.7,321.77,416.39
+MOV0082,Fallen Crossroads Returns,Tamil,Horror,Vishal Bhardwaj,2004,6.8,40.78,64.0
+MOV0083,The Wild Chronicles: Reloaded,Telugu,Thriller,Lijo Jose Pellissery,2001,7.8,28.0,106.59
+MOV0084,Crimson Destiny: The Beginning,Hindi,Thriller,Vetrimaaran,2015,3.9,11.03,6.28
+MOV0085,The Distant Pulse,Hindi,Action,Anurag Kashyap,2004,6.0,82.79,121.23
+MOV0086,The Mystic Crossroads,Telugu,Thriller,Lokesh Kanagaraj,2014,6.8,63.14,108.4
+MOV0087,The Broken Rebellion: The Beginning,Malayalam,Thriller,Trivikram Srinivas,2011,5.2,15.01,13.94
+MOV0088,Rising Throne,Tamil,Drama,Sanjay Leela Bhansali,2003,6.9,123.08,171.21
+MOV0089,Rising Mirage,English,Drama,Christopher Nolan,2014,8.0,406.48,516.17
+MOV0090,Brave Crown: The Beginning,Telugu,Drama,Shoojit Sircar,2010,4.2,73.95,53.56
+MOV0091,The Grand Miracle Returns,Hindi,Action,Vishal Bhardwaj,2015,5.1,133.37,99.38
+MOV0092,Electric Odyssey: The Beginning,Malayalam,Drama,Kabir Khan,2022,6.8,62.65,242.93
+MOV0093,Lost Throne,Kannada,Action,Gautham Vasudev Menon,2005,7.2,11.72,30.88
+MOV0094,The Frozen Echoes Returns,Tamil,Drama,Vetrimaaran,2013,7.6,40.49,26.71
+MOV0095,Sacred Dawn II,Kannada,Action,,2017,6.7,17.79,
+MOV0096,Broken Shadow: The Beginning,Telugu,Horror,Christopher Nolan,2011,7.2,65.24,93.22
+MOV0097,The Wild Throne,Tamil,Comedy,Lijo Jose Pellissery,2026,7.8,86.26,117.94
+MOV0098,The Shattered Eclipse: The Beginning,Telugu,Comedy,Trivikram Srinivas,2010,6.1,64.48,68.29
+MOV0099,Midnight Pulse,Hindi,Romance,Ayan Mukerji,2012,5.8,30.26,50.85
+MOV0100,Wild Vengeance: Untold Story,Hindi,Thriller,Anurag Kashyap,2020,6.4,93.57,148.0
+MOV0101,The Shattered Odyssey,Hindi,Action,Rajkumar Hirani,2022,6.9,13.32,23.61
+MOV0102,Frozen Crown,Tamil,Thriller,Sriram Raghavan,2010,5.7,33.28,
+MOV0103,Electric Labyrinth: Chapter 2,Hindi,Comedy,Shoojit Sircar,2022,6.1,125.11,60.51
+MOV0104,Shattered Destiny,Tamil,Romance,Denis Villeneuve,2015,7.1,,18.62
+MOV0105,Frozen Whisper,Marathi,Thriller,Trivikram Srinivas,2014,6.8,6.21,6.05
+MOV0106,Broken Shadow II,Hindi,Action,Rajkumar Hirani,2020,6.4,58.61,191.94
+MOV0107,Rising Pulse Returns,Telugu,Drama,Shoojit Sircar,2014,4.3,46.29,7.51
+MOV0108,Shattered Dawn,Malayalam,Drama,Sriram Raghavan,2024,6.6,5.41,1.79
+MOV0109,Hidden Sands,Hindi,Comedy,Prashanth Neel,2003,5.3,23.25,27.0
+MOV0110,The Grand Vengeance: Rise,Hindi,Thriller,Zoya Akhtar,2010,7.9,12.14,45.55
+MOV0111,Shadow Whisper: Reloaded,Hindi,Drama,Prashanth Neel,2018,6.2,76.2,154.23
+MOV0112,Shattered Frontier II,Hindi,Adventure,Sukumar,2014,5.3,26.64,15.08
+MOV0113,Grand Crown,Marathi,Comedy,Rajkumar Hirani,2003,6.5,34.97,122.94
+MOV0114,The Dark Sands: Untold Story,Kannada,Drama,Karthik Subbaraj,2020,8.3,10.56,9.26
+MOV0115,Electric Whisper: Untold Story,Tamil,Action,Shoojit Sircar,2012,7.4,27.47,104.43
+MOV0116,The Electric Frontier II,English,Action,Mani Ratnam,2021,6.9,691.56,491.8
+MOV0117,Blazing Chronicles: Rise,Kannada,Drama,Rishab Shetty,2018,4.9,7.99,5.34
+MOV0118,Burning Legacy: The Beginning,Hindi,Action,Lokesh Kanagaraj,2001,,32.56,103.87
+MOV0119,Secret Fortress Returns,English,Action,Kabir Khan,2013,5.8,601.45,255.2
+MOV0120,The Silent Echoes: The Beginning,Tamil,Drama,Trivikram Srinivas,2003,7.8,18.79,86.31
+MOV0121,Wild Empire,Kannada,Action,Vetrimaaran,2015,6.2,8.05,7.81
+MOV0122,Rising Oath: Reloaded,English,Horror,Zoya Akhtar,2020,7.7,360.23,682.05
+MOV0123,Secret Echoes: Rise,Hindi,Action,Rajkumar Hirani,2019,8.3,35.01,
+MOV0124,Broken Storm,Hindi,Thriller,Nag Ashwin,2013,7.4,,13.83
+MOV0125,Silent Rebellion Returns,Hindi,Drama,Sanjay Leela Bhansali,2026,,45.97,155.36
+MOV0126,Shadow Oath II,Telugu,Adventure,Jeethu Joseph,2014,,82.06,314.78
+MOV0127,Golden Shadow: Reloaded,Kannada,Action,Anurag Kashyap,2002,6.0,18.06,13.7
+MOV0128,Blazing Sands,English,Drama,Imtiaz Ali,2007,6.8,934.31,2500.0
+MOV0129,Sacred Rebellion: The Beginning,Hindi,Biography,Anurag Kashyap,2015,6.2,53.0,20.66
+MOV0130,Midnight Fortress: The Beginning,Tamil,Sci-Fi,Ayan Mukerji,2009,9.4,21.77,66.83
+MOV0131,Broken Symphony: Rise,Telugu,Romance,Anurag Kashyap,2003,5.3,,2.14
+MOV0132,Frozen Vengeance: Chapter 2,Hindi,Drama,Prashanth Neel,2017,7.9,45.34,150.96
+MOV0133,Crimson Odyssey,Hindi,Action,Denis Villeneuve,2001,7.3,45.01,125.21
+MOV0134,Broken Symphony: Chapter 2,Telugu,Comedy,Jeethu Joseph,2016,6.9,20.24,113.47
+MOV0135,Midnight Promise: Untold Story,Bengali,Crime,Prashanth Neel,2012,8.5,6.38,32.6
+MOV0136,Broken Rebellion: Untold Story,Telugu,Thriller,,2003,7.0,,14.5
+MOV0137,Grand Oath,Tamil,Thriller,Jeethu Joseph,2025,5.8,63.89,34.81
+MOV0138,Sacred Rebellion: Chapter 2,Malayalam,Drama,S. S. Rajamouli,2024,7.0,18.5,
+MOV0139,Electric Pulse II,Telugu,Romance,Jeethu Joseph,2010,6.4,15.69,19.43
+MOV0140,The Hidden Frontier II,Punjabi,Action,Karthik Subbaraj,2006,7.3,6.83,29.77
+MOV0141,Dark Kingdom: Untold Story,Bengali,Drama,Ayan Mukerji,2011,7.7,9.54,4.04
+MOV0142,Final Legacy: Untold Story,Hindi,Thriller,,2009,5.5,228.2,956.46
+MOV0143,Royal Crossroads II,,Thriller,Sriram Raghavan,2006,8.2,52.63,142.43
+MOV0144,The Crimson Conspiracy: Rise,Hindi,Drama,Nag Ashwin,2012,6.3,14.85,11.0
+MOV0145,Royal Crown,Hindi,Action,Denis Villeneuve,2006,7.2,42.87,107.45
+MOV0146,Burning Pulse,Hindi,Comedy,Anurag Kashyap,2023,7.4,10.28,38.83
+MOV0147,Hidden Vengeance Returns,Tamil,Drama,Mani Ratnam,2016,7.1,60.96,99.87
+MOV0148,Brave Kingdom,Tamil,Comedy,Imtiaz Ali,2009,6.5,137.58,57.69
+MOV0149,Grand Promise Returns,Hindi,,Denis Villeneuve,2009,6.0,138.08,132.53
+MOV0150,Mystic Journey: Untold Story,Hindi,Thriller,Trivikram Srinivas,2023,6.3,61.85,152.69
+MOV0151,Shadow Throne Returns,Marathi,Thriller,Christopher Nolan,2003,8.6,6.63,18.92
+MOV0152,Distant Odyssey: Untold Story,Hindi,Action,S. S. Rajamouli,2019,5.5,10.96,10.01
+MOV0153,Shadow Sands: Untold Story,Hindi,Drama,Lokesh Kanagaraj,2003,5.7,10.07,25.23
+MOV0154,Final Kingdom: The Beginning,Telugu,Action,Nag Ashwin,2021,5.6,5.0,8.41
+MOV0155,Secret Conspiracy II,Punjabi,Action,Nag Ashwin,2006,6.8,16.21,39.12
+MOV0156,The Golden Crown: The Beginning,Hindi,Adventure,Kabir Khan,2021,4.6,30.34,
+MOV0157,The Midnight Journey Returns,Malayalam,Drama,Christopher Nolan,2000,4.8,18.85,11.02
+MOV0158,Last Kingdom: Rise,Kannada,Romance,Gautham Vasudev Menon,2011,6.3,,11.28
+MOV0159,Fierce Chronicles,Hindi,Drama,Rajkumar Hirani,2023,4.9,36.05,25.59
+MOV0160,Midnight Odyssey: Untold Story,Malayalam,Comedy,Sriram Raghavan,2012,5.0,11.05,17.61
+MOV0161,Broken Eclipse: Rise,Telugu,Romance,Rajkumar Hirani,2009,4.9,,16.42
+MOV0162,Final Crossroads,Tamil,Comedy,Anurag Kashyap,2014,5.5,24.68,33.33
+MOV0163,Final Crossroads: Rise,Tamil,Thriller,,2026,7.6,61.51,214.8
+MOV0164,Rising Mirage: Rise,Tamil,Drama,Mani Ratnam,2012,7.8,28.55,64.31
+MOV0165,Electric Symphony Returns,Hindi,Drama,Shoojit Sircar,2022,9.1,25.25,77.56
+MOV0166,Brave Frontier: Chapter 2,English,Crime,Zoya Akhtar,2021,9.0,325.99,299.77
+MOV0167,Endless Kingdom: The Beginning,Telugu,Sci-Fi,Trivikram Srinivas,2021,7.6,32.6,44.83
+MOV0168,Silent Fortress: Reloaded,Hindi,Biography,Nag Ashwin,2020,7.9,14.72,81.59
+MOV0169,Grand Fortress,Hindi,Action,Gautham Vasudev Menon,2021,6.8,14.72,22.35
+MOV0170,Distant Destiny: Chapter 2,Tamil,Romance,Christopher Nolan,2008,7.3,13.34,72.78
+MOV0171,Distant Fortress: Chapter 2,Malayalam,Crime,Imtiaz Ali,2025,9.1,2.57,3.63
+MOV0172,The Silent Legacy: Rise,Hindi,Action,Rajkumar Hirani,2008,7.1,22.02,38.99
+MOV0173,Forgotten Vengeance,Tamil,Action,Nag Ashwin,2014,8.1,60.76,88.98
+MOV0174,Final Throne: Rise,Hindi,Romance,Sriram Raghavan,2009,5.4,38.39,55.37
+MOV0175,Electric Symphony: The Beginning,Tamil,Thriller,Imtiaz Ali,2023,5.7,28.68,54.92
+MOV0176,The Endless Horizon Returns,Hindi,Sci-Fi,Jeethu Joseph,2025,,36.96,81.29
+MOV0177,Rising Kingdom,Malayalam,Action,Christopher Nolan,2024,6.8,7.08,19.78
+MOV0178,Royal Empire,Telugu,Romance,Mani Ratnam,2009,5.8,6.32,6.9
+MOV0179,Broken Eclipse,Marathi,Action,Prashanth Neel,2007,9.4,17.26,36.34
+MOV0180,Hidden Destiny: Untold Story,Hindi,Action,Denis Villeneuve,2023,6.8,82.31,37.26
+MOV0181,Fallen Chronicles: Untold Story,Telugu,Action,Karthik Subbaraj,2015,6.0,17.83,31.37
+MOV0182,Final Labyrinth,Hindi,Romance,Lijo Jose Pellissery,2016,6.8,29.13,46.24
+MOV0183,Shadow Crown,Marathi,Comedy,Nag Ashwin,2025,6.6,8.45,10.94
+MOV0184,Eternal Mirage,English,,Rishab Shetty,2026,6.8,717.23,899.31
+MOV0185,Distant Mirage: Chapter 2,Hindi,Drama,Sanjay Leela Bhansali,2004,4.5,13.41,9.6
+MOV0186,The Crimson Fortress II,Tamil,Horror,Imtiaz Ali,2003,8.3,37.24,62.37
+MOV0187,The Fierce Eclipse II,Kannada,Drama,Lokesh Kanagaraj,2017,8.4,8.32,11.75
+MOV0188,Final Mirage: Chapter 2,Tamil,Romance,Kabir Khan,2023,8.5,72.8,172.56
+MOV0189,Grand Crossroads,Tamil,Thriller,Vishal Bhardwaj,2018,7.0,50.11,102.06
+MOV0190,The Shattered Shadow: Reloaded,Hindi,Drama,Sanjay Leela Bhansali,2003,7.5,53.09,53.42
+MOV0191,Royal Journey,Hindi,Thriller,Mani Ratnam,2006,5.5,30.3,23.6
+MOV0192,Electric Conspiracy,English,Drama,S. S. Rajamouli,2009,7.7,932.21,1413.31
+MOV0193,Rising Miracle: Untold Story,Marathi,Romance,Lokesh Kanagaraj,2024,6.9,51.88,75.62
+MOV0194,Shattered Vengeance Returns,Tamil,Thriller,Nag Ashwin,2017,6.0,48.38,51.72
+MOV0195,Wild Dawn Returns,Telugu,Drama,Rajkumar Hirani,2018,7.7,18.21,48.42
+MOV0196,Forgotten Symphony: Chapter 2,Telugu,Horror,Mani Ratnam,2003,7.8,20.62,12.45
+MOV0197,Burning Kingdom,Malayalam,Drama,Prashanth Neel,2009,6.7,4.74,2.52
+MOV0198,Forgotten Kingdom: Untold Story,English,Thriller,Vishal Bhardwaj,2000,7.2,348.57,614.85
+MOV0199,The Blazing Fortress: Reloaded,English,Horror,Karthik Subbaraj,2022,5.3,903.92,582.02
+MOV0200,Burning Journey,Kannada,Comedy,Denis Villeneuve,2017,8.2,5.61,19.09
+MOV0201,Rising Frontier: The Beginning,Tamil,Action,Ayan Mukerji,2004,5.4,28.8,60.47
+MOV0202,Frozen Dawn: The Beginning,Hindi,Crime,Nag Ashwin,2014,5.7,49.38,61.52
+MOV0203,The Secret Chronicles,Hindi,Comedy,Denis Villeneuve,2016,6.7,168.6,116.43
+MOV0204,Shattered Conspiracy Returns,English,Drama,Rishab Shetty,2002,8.0,933.05,2500.0
+MOV0205,Fierce Conspiracy: Untold Story,Tamil,,Sukumar,2011,8.0,21.8,45.67
+MOV0206,The Silent Legacy: The Beginning,Hindi,Romance,Sriram Raghavan,2001,6.6,10.1,5.2
+MOV0207,Fierce Kingdom: The Beginning,Hindi,Comedy,Vishal Bhardwaj,2000,7.6,112.48,76.86
+MOV0208,Rising Conspiracy Returns,Malayalam,Thriller,Prashanth Neel,2022,4.4,11.55,21.9
+MOV0209,Shattered Oath Returns,Hindi,Horror,Lijo Jose Pellissery,2020,5.7,210.12,541.23
+MOV0210,Fierce Promise: The Beginning,Hindi,Romance,Sukumar,2016,5.7,73.65,15.35
+MOV0211,Hidden Echoes II,Tamil,Action,Nag Ashwin,2021,8.2,52.91,41.92
+MOV0212,The Shadow Odyssey,Malayalam,Drama,Sriram Raghavan,2015,7.5,7.35,25.62
+MOV0213,Shadow Conspiracy: The Beginning,Tamil,Drama,Ayan Mukerji,2004,6.8,13.05,18.3
+MOV0214,Final Rebellion: Chapter 2,Hindi,Romance,Imtiaz Ali,2014,7.0,27.52,64.57
+MOV0215,Lost Eclipse II,Malayalam,Action,Trivikram Srinivas,2002,8.6,4.54,9.01
+MOV0216,The Rising Vengeance: The Beginning,Hindi,Thriller,Mani Ratnam,2006,6.4,57.55,113.45
+MOV0217,The Brave Destiny: The Beginning,Telugu,Romance,Denis Villeneuve,2010,4.9,132.66,111.89
+MOV0218,Dark Odyssey: The Beginning,Malayalam,Horror,Lijo Jose Pellissery,2009,8.0,8.31,11.51
+MOV0219,The Last Miracle: Untold Story,Tamil,Drama,Karthik Subbaraj,2008,6.8,73.91,208.78
+MOV0220,Silent Crossroads: The Beginning,English,Sci-Fi,,2013,7.8,177.38,357.6
+MOV0221,Forgotten Journey,Tamil,Action,Imtiaz Ali,2012,6.5,18.43,37.19
+MOV0222,The Wild Sands: Untold Story,Tamil,Sci-Fi,Sriram Raghavan,2024,5.5,35.22,39.44
+MOV0223,The Golden Fortress: Untold Story,Hindi,,Nag Ashwin,2024,7.1,32.51,36.04
+MOV0224,The Royal Shadow,Telugu,Drama,Vishal Bhardwaj,2001,6.6,32.73,125.99
+MOV0225,The Grand Crossroads: The Beginning,Hindi,Romance,Sriram Raghavan,2002,6.8,114.29,204.33
+MOV0226,Hidden Echoes Returns,Hindi,Action,Trivikram Srinivas,2006,8.7,67.77,113.28
+MOV0227,The Mystic Dawn: Chapter 2,Punjabi,Drama,Prashanth Neel,2020,5.2,7.74,16.42
+MOV0228,Secret Fortress: Untold Story,Telugu,Romance,Denis Villeneuve,2017,7.0,127.15,80.12
+MOV0229,Sacred Sands: Chapter 2,English,Romance,Imtiaz Ali,2002,5.5,736.07,2500.0
+MOV0230,The Sacred Crossroads: Chapter 2,Tamil,Comedy,Anurag Kashyap,2009,3.2,41.82,15.82
+MOV0231,Shadow Echoes II,Kannada,Comedy,Zoya Akhtar,2021,6.5,5.04,2.92
+MOV0232,The Wild Shadow,Tamil,Thriller,Lokesh Kanagaraj,2006,6.6,48.94,228.6
+MOV0233,The Eternal Odyssey,Tamil,Drama,Rishab Shetty,2008,7.4,127.13,152.89
+MOV0234,Shattered Promise: Chapter 2,Telugu,Drama,Vishal Bhardwaj,2016,6.3,45.74,67.3
+MOV0235,Dark Kingdom: The Beginning,Hindi,Action,Jeethu Joseph,2010,4.7,156.7,196.39
+MOV0236,The Fierce Sands: Untold Story,Malayalam,Horror,Jeethu Joseph,2006,5.5,40.99,89.46
+MOV0237,Hidden Whisper: The Beginning,Hindi,Comedy,Lijo Jose Pellissery,2023,8.3,26.36,62.55
+MOV0238,The Electric Destiny,Hindi,Drama,Lijo Jose Pellissery,2013,5.5,18.31,12.15
+MOV0239,Grand Mirage: Chapter 2,Tamil,Thriller,Rajkumar Hirani,2018,8.7,17.34,42.09
+MOV0240,Fallen Whisper: The Beginning,Hindi,Crime,Karthik Subbaraj,2003,8.0,9.13,12.8
+MOV0241,Forgotten Crown: The Beginning,Bengali,Action,Sukumar,2025,6.2,6.94,9.99
+MOV0242,Wild Rebellion Returns,Bengali,,Christopher Nolan,2005,5.7,23.23,71.64
+MOV0243,Golden Dawn,Marathi,Thriller,Shoojit Sircar,2009,8.0,2.13,6.41
+MOV0244,Shadow Journey: Chapter 2,Telugu,Comedy,Prashanth Neel,2006,6.3,13.71,19.7
+MOV0245,Golden Kingdom: Chapter 2,Hindi,Action,Sukumar,2012,4.6,,36.48
+MOV0246,Silent Pulse: The Beginning,Marathi,Horror,Lijo Jose Pellissery,2013,7.3,,14.54
+MOV0247,Final Pulse,Telugu,Crime,Ayan Mukerji,2003,7.1,21.15,15.96
+MOV0248,The Royal Promise: The Beginning,Bengali,Thriller,Ayan Mukerji,2007,8.1,6.97,13.45
+MOV0249,Fallen Symphony: Untold Story,Bengali,Comedy,Sriram Raghavan,2004,7.1,8.33,67.01
+MOV0250,Endless Labyrinth: Rise,,Crime,Nag Ashwin,2000,5.9,739.01,1838.59
+MOV0251,Blazing Echoes,Hindi,Comedy,Lokesh Kanagaraj,2003,8.3,17.81,25.07
+MOV0252,Fierce Conspiracy: The Beginning,Telugu,Action,Christopher Nolan,2002,8.4,14.85,19.97
+MOV0253,The Crimson Eclipse Returns,English,Thriller,Shoojit Sircar,2008,6.9,639.13,613.99
+MOV0254,Golden Journey: The Beginning,Hindi,Comedy,Vishal Bhardwaj,2007,6.7,12.74,31.01
+MOV0255,Final Fortress Returns,Hindi,Thriller,S. S. Rajamouli,2000,4.9,5.0,11.95
+MOV0256,Silent Shadow Returns,Tamil,Romance,Lokesh Kanagaraj,2026,5.8,81.77,131.38
+MOV0257,Dark Chronicles Returns,Marathi,Crime,Zoya Akhtar,2005,7.6,4.22,7.93
+MOV0258,Final Conspiracy: Untold Story,Malayalam,Crime,Sukumar,2008,5.9,11.58,9.81
+MOV0259,The Broken Storm Returns,Tamil,Thriller,,2006,4.7,8.75,8.52
+MOV0260,The Sacred Promise: Untold Story,Hindi,Action,Jeethu Joseph,2003,9.4,99.79,139.53
+MOV0261,Royal Dawn II,Tamil,Adventure,Kabir Khan,2012,4.7,287.76,64.27
+MOV0262,Sacred Odyssey,Punjabi,Sci-Fi,Karthik Subbaraj,2016,9.4,11.34,78.3
+MOV0263,Golden Kingdom,Hindi,Action,Zoya Akhtar,2001,6.2,30.57,19.47
+MOV0264,Lost Miracle,Tamil,Crime,Prashanth Neel,2004,6.5,,26.92
+MOV0265,Fierce Mirage Returns,English,Sci-Fi,Denis Villeneuve,2011,5.7,717.39,1176.36
+MOV0266,Shattered Eclipse: Untold Story,Malayalam,Thriller,Vishal Bhardwaj,2026,7.6,6.78,29.21
+MOV0267,The Hidden Promise Returns,Malayalam,Comedy,Sriram Raghavan,2020,4.7,19.32,17.95
+MOV0268,Broken Whisper: Chapter 2,Malayalam,Drama,Nag Ashwin,2007,,5.47,
+MOV0269,Frozen Destiny,Telugu,Action,Rishab Shetty,2005,8.7,87.45,151.36
+MOV0270,Grand Sands: Rise,Hindi,,Jeethu Joseph,2007,5.6,32.86,22.0
+MOV0271,Grand Rebellion: The Beginning,Kannada,Romance,Jeethu Joseph,2017,7.6,12.33,20.4
+MOV0272,Sacred Oath: The Beginning,Kannada,Action,Imtiaz Ali,2002,5.2,12.9,
+MOV0273,Fallen Shadow: Untold Story,English,Drama,S. S. Rajamouli,2021,7.5,361.02,115.2
+MOV0274,Forgotten Odyssey: Untold Story,Marathi,Drama,Vetrimaaran,2011,8.8,6.48,10.63
+MOV0275,Brave Pulse Returns,Tamil,Thriller,Sukumar,2025,5.9,,13.15
+MOV0276,Distant Journey II,Tamil,Crime,Ayan Mukerji,2002,4.1,45.11,12.59
+MOV0277,The Hidden Crossroads: Rise,Kannada,Drama,S. S. Rajamouli,2021,8.8,6.54,20.52
+MOV0278,Final Symphony,Tamil,Drama,Rajkumar Hirani,2005,7.8,41.91,29.53
+MOV0279,Endless Crown: Rise,Malayalam,Romance,S. S. Rajamouli,2001,6.0,6.91,3.45
+MOV0280,Blazing Frontier,Kannada,Thriller,S. S. Rajamouli,2022,6.3,4.14,
+MOV0281,Dark Destiny Returns,English,Drama,Zoya Akhtar,2011,5.2,926.91,2271.66
+MOV0282,Midnight Sands,Telugu,Thriller,Shoojit Sircar,2001,8.4,11.36,21.52
+MOV0283,Forgotten Echoes Returns,Telugu,Action,S. S. Rajamouli,2005,5.9,14.04,7.2
+MOV0284,Silent Oath,Hindi,Action,Shoojit Sircar,2016,4.8,41.9,21.53
+MOV0285,Royal Destiny,Tamil,Thriller,Imtiaz Ali,2002,6.9,61.7,172.62
+MOV0286,Wild Journey: Chapter 2,Hindi,Drama,Jeethu Joseph,2001,5.5,12.89,14.05
+MOV0287,Royal Legacy: Reloaded,Telugu,Crime,Trivikram Srinivas,2022,5.3,16.22,14.47
+MOV0288,Burning Odyssey: Rise,Tamil,Drama,Rajkumar Hirani,2019,6.0,37.12,52.86
+MOV0289,Royal Crown: Untold Story,Hindi,Comedy,Lokesh Kanagaraj,2007,6.7,36.45,49.3
+MOV0290,The Dark Dawn,Tamil,Comedy,Trivikram Srinivas,2021,4.8,8.33,18.5
+MOV0291,Blazing Whisper: The Beginning,Hindi,Action,Sriram Raghavan,2011,8.4,37.99,46.47
+MOV0292,Shadow Legacy: Rise,Hindi,Comedy,Ayan Mukerji,2025,7.5,19.91,18.85
+MOV0293,Final Miracle,English,Action,Nag Ashwin,2003,,867.66,421.16
+MOV0294,The Fierce Mirage,Telugu,Biography,Rajkumar Hirani,2004,5.4,133.61,92.33
+MOV0295,Grand Empire: The Beginning,Hindi,Action,Vetrimaaran,2012,6.5,17.01,11.05
+MOV0296,Shattered Destiny II,Tamil,Drama,Gautham Vasudev Menon,2014,7.8,55.55,113.16
+MOV0297,The Fallen Shadow,Kannada,Action,Denis Villeneuve,2024,7.6,4.48,7.7
+MOV0298,Golden Dawn: Rise,Hindi,Adventure,Prashanth Neel,2022,8.0,183.58,167.59
+MOV0299,The Hidden Conspiracy: Chapter 2,Tamil,Thriller,Sukumar,2015,6.0,127.12,216.6
+MOV0300,Forgotten Miracle: The Beginning,Hindi,Comedy,Christopher Nolan,2009,2.8,51.24,47.87
+MOV0301,Blazing Horizon: Untold Story,Hindi,Action,Mani Ratnam,2024,8.2,47.7,115.28
+MOV0302,The Blazing Odyssey,Tamil,Romance,Lokesh Kanagaraj,2022,6.4,45.84,11.3
+MOV0303,Rising Crossroads: The Beginning,Tamil,Action,Zoya Akhtar,2015,7.5,21.85,132.01
+MOV0304,Shattered Crown: The Beginning,Tamil,Horror,Lokesh Kanagaraj,2011,8.8,42.64,148.57
+MOV0305,Sacred Chronicles: Rise,Malayalam,Action,Zoya Akhtar,2016,9.4,5.23,44.45
+MOV0306,Lost Kingdom: Rise,Punjabi,Action,Trivikram Srinivas,2015,5.8,14.19,31.73
+MOV0307,The Fallen Mirage: The Beginning,Tamil,Action,Zoya Akhtar,2011,6.8,69.25,227.42
+MOV0308,Electric Shadow: Rise,Telugu,Thriller,Ayan Mukerji,2007,8.4,24.01,54.61
+MOV0309,Fallen Sands,Kannada,Thriller,Denis Villeneuve,2019,5.5,6.58,5.61
+MOV0310,The Hidden Dawn: Reloaded,Hindi,Action,Sukumar,2002,5.8,11.82,16.58
+MOV0311,Broken Dawn: The Beginning,Telugu,Romance,Sukumar,2015,5.8,114.35,79.39
+MOV0312,Shadow Pulse,,Thriller,Ayan Mukerji,2012,6.6,,38.32
+MOV0313,Frozen Miracle,Hindi,Thriller,Imtiaz Ali,2022,6.3,27.97,6.37
+MOV0314,Forgotten Empire: Chapter 2,Bengali,Thriller,Nag Ashwin,2018,5.8,12.31,13.93
+MOV0315,Last Legacy: The Beginning,English,Drama,Trivikram Srinivas,2007,5.3,782.43,1786.4
+MOV0316,The Shattered Vengeance II,Malayalam,Thriller,Christopher Nolan,2021,7.7,18.2,33.51
+MOV0317,Brave Throne: Reloaded,Telugu,Action,Imtiaz Ali,2004,8.3,44.44,266.72
+MOV0318,Distant Storm,Hindi,Action,Rishab Shetty,2019,8.5,8.79,15.02
+MOV0319,Electric Conspiracy: The Beginning,Hindi,Sci-Fi,Anurag Kashyap,2007,6.0,9.84,21.94
+MOV0320,Midnight Frontier,Hindi,Crime,Lokesh Kanagaraj,2023,7.7,20.36,19.92
+MOV0321,Golden Destiny II,Tamil,Drama,Jeethu Joseph,2011,6.9,10.77,29.24
+MOV0322,Shadow Shadow: Rise,Malayalam,Drama,Mani Ratnam,2000,5.9,8.44,11.1
+MOV0323,The Grand Odyssey: Reloaded,Malayalam,Comedy,Zoya Akhtar,2024,7.6,4.91,7.22
+MOV0324,Crimson Horizon: The Beginning,Hindi,Drama,Vetrimaaran,2020,5.8,30.48,6.3
+MOV0325,Forgotten Labyrinth: The Beginning,Bengali,Action,Sriram Raghavan,2019,6.1,26.79,27.09
+MOV0326,The Electric Miracle: Reloaded,Malayalam,Action,Christopher Nolan,2005,4.8,9.64,9.0
+MOV0327,Hidden Conspiracy,Tamil,Comedy,Ayan Mukerji,2021,6.0,25.6,50.97
+MOV0328,The Brave Journey: Chapter 2,Tamil,Comedy,Jeethu Joseph,2017,6.9,46.06,184.6
+MOV0329,Golden Miracle: Untold Story,Telugu,Action,Denis Villeneuve,2007,8.6,18.32,142.13
+MOV0330,The Sacred Miracle: Rise,Hindi,Drama,Gautham Vasudev Menon,2006,6.1,67.82,181.89
+MOV0331,Dark Empire: The Beginning,Telugu,Drama,Denis Villeneuve,2000,5.3,50.45,33.35
+MOV0332,Lost Echoes II,Malayalam,Comedy,Shoojit Sircar,2020,8.5,10.25,17.06
+MOV0333,Last Fortress: Untold Story,Hindi,Action,Vishal Bhardwaj,2015,5.9,37.76,69.04
+MOV0334,Shadow Crown Returns,Hindi,Action,Shoojit Sircar,2011,4.3,187.82,
+MOV0335,Shadow Oath,Hindi,Romance,Kabir Khan,2005,6.8,73.77,301.76
+MOV0336,Royal Echoes: Untold Story,Hindi,Action,Kabir Khan,2019,6.2,214.78,1317.75
+MOV0337,The Wild Empire: Reloaded,English,Comedy,Gautham Vasudev Menon,2001,9.4,471.36,2500.0
+MOV0338,The Forgotten Kingdom: Reloaded,Malayalam,Drama,Sriram Raghavan,2013,7.2,,59.43
+MOV0339,Blazing Labyrinth Returns,Telugu,Action,Anurag Kashyap,2003,6.4,23.97,43.52
+MOV0340,Royal Labyrinth,Hindi,Drama,Shoojit Sircar,2000,5.4,26.06,61.49
+MOV0341,The Broken Echoes: Untold Story,Telugu,Romance,Sukumar,2022,7.0,29.91,130.94
+MOV0342,Broken Miracle: Chapter 2,Telugu,Sci-Fi,Gautham Vasudev Menon,2017,8.5,27.5,50.69
+MOV0343,The Dark Frontier: Reloaded,Hindi,Sci-Fi,Lijo Jose Pellissery,2012,7.0,35.62,37.46
+MOV0344,The Last Frontier: Chapter 2,Telugu,Drama,Gautham Vasudev Menon,2001,5.5,20.23,12.42
+MOV0345,The Electric Pulse Returns,Telugu,Comedy,Kabir Khan,2008,7.3,67.05,60.31
+MOV0346,Broken Eclipse II,Tamil,Action,Denis Villeneuve,2020,6.5,20.7,11.13
+MOV0347,Burning Destiny,Tamil,Drama,Ayan Mukerji,2001,7.2,57.82,105.79
+MOV0348,Grand Vengeance,Hindi,Horror,,2026,6.1,121.34,
+MOV0349,Silent Destiny,Telugu,Action,Ayan Mukerji,2024,6.1,24.45,17.53
+MOV0350,Grand Kingdom: Chapter 2,Tamil,Action,Kabir Khan,2008,6.1,65.05,122.42
+MOV0351,The Eternal Storm,Tamil,Action,Jeethu Joseph,2000,7.8,53.27,105.97
+MOV0352,Shattered Rebellion,English,Action,Sanjay Leela Bhansali,2010,6.1,809.19,1276.32
+MOV0353,Endless Promise: Reloaded,Tamil,Action,Karthik Subbaraj,2002,6.0,224.74,634.15
+MOV0354,The Lost Promise Returns,Hindi,Comedy,Zoya Akhtar,2019,5.4,20.61,35.49
+MOV0355,Mystic Empire Returns,Hindi,Thriller,Mani Ratnam,2022,7.2,7.86,32.81
+MOV0356,Royal Horizon,Tamil,Horror,Vetrimaaran,2025,7.0,68.34,107.03
+MOV0357,Burning Fortress: Rise,Hindi,Romance,Kabir Khan,2003,6.0,18.51,61.31
+MOV0358,The Endless Crown: Untold Story,Tamil,Drama,Mani Ratnam,2017,5.7,161.03,217.75
+MOV0359,The Golden Journey: Chapter 2,Bengali,Drama,Jeethu Joseph,2022,9.0,18.2,45.14
+MOV0360,Last Storm: Chapter 2,Tamil,Drama,Nag Ashwin,2005,,16.66,28.28
+MOV0361,Brave Crown: Reloaded,Telugu,Comedy,S. S. Rajamouli,2002,,18.03,15.91
+MOV0362,Mystic Rebellion: The Beginning,Tamil,Drama,Trivikram Srinivas,2021,8.3,143.1,1041.15
+MOV0363,Mystic Symphony,Telugu,Comedy,Denis Villeneuve,2010,2.5,30.83,8.95
+MOV0364,Lost Sands Returns,Tamil,Drama,Prashanth Neel,2014,7.6,21.41,16.45
+MOV0365,Broken Symphony: Untold Story,Bengali,Thriller,Lijo Jose Pellissery,2021,,10.17,19.54
+MOV0366,Shattered Journey: Untold Story,Telugu,Thriller,Karthik Subbaraj,2004,6.9,21.32,24.24
+MOV0367,Shadow Echoes: Reloaded,Bengali,Drama,Imtiaz Ali,2019,6.2,11.81,53.96
+MOV0368,Blazing Storm: Reloaded,Marathi,Crime,Sanjay Leela Bhansali,2009,8.0,9.46,13.14
+MOV0369,The Blazing Whisper: Untold Story,Hindi,Romance,Anurag Kashyap,2011,7.1,69.7,130.05
+MOV0370,Electric Legacy,Hindi,,Denis Villeneuve,2014,6.8,23.8,
+MOV0371,Shadow Oath: Reloaded,Hindi,Sci-Fi,Imtiaz Ali,2016,5.4,15.61,25.99
+MOV0372,Brave Empire: Chapter 2,Hindi,Thriller,Karthik Subbaraj,2009,9.0,24.62,33.02
+MOV0373,Brave Journey,Hindi,Horror,,2005,6.6,24.49,52.01
+MOV0374,Burning Shadow: Rise,Malayalam,Romance,Prashanth Neel,2017,9.4,9.45,17.05
+MOV0375,Shadow Empire: The Beginning,Hindi,Thriller,Kabir Khan,2012,9.1,56.79,33.96
+MOV0376,Rising Echoes: Chapter 2,Hindi,Action,Zoya Akhtar,2002,4.3,54.21,40.25
+MOV0377,The Last Shadow: Untold Story,English,Drama,Anurag Kashyap,2023,5.7,668.49,756.82
+MOV0378,Lost Labyrinth Returns,Hindi,Thriller,Lijo Jose Pellissery,2009,5.3,91.81,155.08
+MOV0379,The Final Storm: Chapter 2,Kannada,Comedy,Rajkumar Hirani,2013,6.5,7.74,28.1
+MOV0380,Shattered Sands Returns,Hindi,Drama,Anurag Kashyap,2005,6.8,21.6,106.27
+MOV0381,Electric Dawn: Chapter 2,Hindi,Action,Rajkumar Hirani,2002,6.9,15.46,39.39
+MOV0382,Brave Horizon: Chapter 2,Malayalam,Sci-Fi,Nag Ashwin,2015,8.0,5.2,
+MOV0383,The Electric Crown: The Beginning,Tamil,Adventure,Rajkumar Hirani,2006,8.5,44.71,35.86
+MOV0384,Wild Crown: The Beginning,English,Thriller,Anurag Kashyap,2019,7.9,313.99,646.03
+MOV0385,Rising Horizon,Malayalam,Action,Lokesh Kanagaraj,2013,5.9,9.84,12.8
+MOV0386,The Fallen Shadow: Rise,Kannada,Drama,Trivikram Srinivas,2008,5.6,18.82,17.21
+MOV0387,The Shadow Miracle,Hindi,Action,Vetrimaaran,2014,6.6,27.57,56.3
+MOV0388,Secret Chronicles: Rise,Hindi,Crime,Kabir Khan,2020,7.2,65.73,211.98
+MOV0389,Midnight Vengeance: Reloaded,Malayalam,Action,Kabir Khan,2002,6.4,,8.72
+MOV0390,Midnight Pulse: Chapter 2,Kannada,Thriller,Jeethu Joseph,2001,4.9,8.76,4.28
+MOV0391,The Frozen Empire,Punjabi,Drama,Denis Villeneuve,2026,7.5,3.27,4.96
+MOV0392,Mystic Empire,,Thriller,Mani Ratnam,2001,6.1,9.95,7.96
+MOV0393,Blazing Symphony: Untold Story,Telugu,Comedy,Shoojit Sircar,2002,6.1,5.0,2.05
+MOV0394,Shattered Storm II,Kannada,Sci-Fi,Ayan Mukerji,2017,6.5,6.73,4.65
+MOV0395,The Lost Labyrinth: Rise,Telugu,Action,Sukumar,2013,6.3,229.64,
+MOV0396,Blazing Shadow: Chapter 2,Marathi,Action,,2019,6.1,4.05,10.6
+MOV0397,The Blazing Mirage,English,Action,Nag Ashwin,2017,4.9,594.05,1509.84
+MOV0398,The Mystic Empire,Telugu,Horror,S. S. Rajamouli,2009,6.5,5.0,3.24
+MOV0399,Broken Pulse,Malayalam,Horror,Mani Ratnam,2024,7.5,22.45,53.16
+MOV0400,The Sacred Journey,Malayalam,Comedy,Sukumar,2001,6.9,10.86,27.84
+MOV0401,The Shadow Symphony,Hindi,Comedy,Anurag Kashyap,2024,7.8,21.93,14.7
+MOV0402,Brave Crown II,Marathi,Comedy,Rishab Shetty,2021,5.7,17.16,20.39
+MOV0403,The Electric Shadow: Reloaded,Tamil,Action,Gautham Vasudev Menon,2000,4.9,5.0,21.81
+MOV0404,Burning Oath,English,Crime,Vetrimaaran,2003,6.3,270.1,526.9
+MOV0405,Forgotten Whisper,Telugu,Drama,Denis Villeneuve,2013,5.8,9.73,9.13
+MOV0406,Fallen Symphony: Chapter 2,English,Drama,Sriram Raghavan,2000,5.9,425.21,334.14
+MOV0407,The Royal Symphony: The Beginning,Telugu,Thriller,Sriram Raghavan,2013,6.9,20.21,7.89
+MOV0408,Silent Journey,Hindi,Action,Rajkumar Hirani,2015,5.9,68.42,105.07
+MOV0409,The Mystic Promise: Reloaded,Marathi,Action,Gautham Vasudev Menon,2021,5.0,10.94,33.68
+MOV0410,Burning Echoes II,Hindi,Romance,Sanjay Leela Bhansali,2013,5.9,102.62,68.4
+MOV0411,Crimson Rebellion,Hindi,Action,Sanjay Leela Bhansali,2019,,39.1,16.52
+MOV0412,The Sacred Oath: Reloaded,Bengali,Comedy,Lokesh Kanagaraj,2002,7.5,19.98,21.54
+MOV0413,Final Vengeance,Bengali,Drama,Shoojit Sircar,2002,7.5,9.54,28.09
+MOV0414,The Lost Rebellion Returns,Tamil,Drama,Zoya Akhtar,2008,7.2,20.05,23.6
+MOV0415,Final Labyrinth: Reloaded,Tamil,Drama,Jeethu Joseph,2005,6.4,116.57,88.1
+MOV0416,The Electric Miracle,Telugu,Drama,Nag Ashwin,2024,7.1,18.12,27.9
+MOV0417,The Last Storm II,Hindi,Comedy,Sriram Raghavan,2012,6.5,44.36,68.01
+MOV0418,The Last Pulse,Telugu,Drama,Karthik Subbaraj,2020,6.7,63.66,35.79
+MOV0419,Final Miracle: Untold Story,Malayalam,Thriller,Trivikram Srinivas,2001,5.4,17.98,15.32
+MOV0420,Fallen Pulse: Chapter 2,Malayalam,Thriller,Vishal Bhardwaj,2007,6.7,4.41,4.42
+MOV0421,Distant Throne: Chapter 2,Kannada,Comedy,Imtiaz Ali,2020,7.1,20.83,20.89
+MOV0422,The Mystic Journey: Reloaded,Kannada,Crime,Rajkumar Hirani,2001,7.0,5.03,3.86
+MOV0423,Golden Conspiracy: Untold Story,Hindi,Romance,Trivikram Srinivas,2003,4.9,65.96,102.19
+MOV0424,The Grand Storm: Chapter 2,Telugu,Action,Lokesh Kanagaraj,2024,6.7,52.19,
+MOV0425,Secret Legacy: The Beginning,Hindi,Action,Prashanth Neel,2014,4.7,66.41,14.27
+MOV0426,Dark Empire: Reloaded,Tamil,Drama,Vishal Bhardwaj,2003,6.8,11.89,20.04
+MOV0427,Golden Miracle,Telugu,Comedy,Vishal Bhardwaj,2012,5.7,54.58,93.6
+MOV0428,Grand Crossroads II,English,Action,Rajkumar Hirani,2011,8.8,160.29,204.87
+MOV0429,Endless Rebellion,Telugu,Thriller,Mani Ratnam,2012,6.8,83.33,82.21
+MOV0430,Forgotten Echoes: Reloaded,Hindi,Comedy,Sanjay Leela Bhansali,2013,7.6,86.68,96.41
+MOV0431,The Golden Rebellion,Hindi,Drama,Sanjay Leela Bhansali,2019,9.3,214.7,401.47
+MOV0432,Fierce Promise: Untold Story,Kannada,Romance,S. S. Rajamouli,2017,5.5,8.64,17.93
+MOV0433,Mystic Vengeance: Reloaded,Tamil,Action,Sukumar,2005,7.2,68.66,99.16
+MOV0434,Sacred Fortress: Rise,Hindi,Action,Denis Villeneuve,2010,5.1,86.86,134.29
+MOV0435,Blazing Dawn,Hindi,Romance,,2001,7.0,16.6,13.15
+MOV0436,Brave Shadow: Rise,Malayalam,Thriller,Anurag Kashyap,2022,8.9,34.72,59.07
+MOV0437,Shadow Sands: Chapter 2,Hindi,Comedy,Shoojit Sircar,2018,5.8,13.39,27.4
+MOV0438,Midnight Legacy: Chapter 2,English,Thriller,Gautham Vasudev Menon,2018,5.4,642.41,373.53
+MOV0439,Distant Labyrinth: The Beginning,Malayalam,Drama,Nag Ashwin,2004,6.5,11.74,29.93
+MOV0440,The Fierce Shadow: Rise,Hindi,Romance,Christopher Nolan,2018,9.3,71.99,112.09
+MOV0441,Fierce Legacy: The Beginning,Hindi,Romance,Vetrimaaran,2001,7.6,12.56,17.28
+MOV0442,Royal Frontier: Reloaded,Punjabi,Comedy,Mani Ratnam,2009,5.4,10.02,29.13
+MOV0443,The Blazing Crown Returns,Telugu,Drama,,2024,8.5,48.61,74.28
+MOV0444,Blazing Symphony Returns,Telugu,Comedy,Sriram Raghavan,2001,4.4,13.28,10.32
+MOV0445,The Midnight Pulse: Untold Story,Kannada,Drama,Rishab Shetty,2010,9.4,11.55,41.09
+MOV0446,Last Destiny,Bengali,Action,Vetrimaaran,2017,7.7,32.48,65.17
+MOV0447,Grand Echoes Returns,Punjabi,Crime,Vetrimaaran,2023,8.9,14.75,38.01
+MOV0448,The Electric Oath Returns,Malayalam,Action,Denis Villeneuve,2014,4.5,18.96,13.4
+MOV0449,The Midnight Throne: Chapter 2,Telugu,Biography,Zoya Akhtar,2008,6.8,5.0,3.04
+MOV0450,The Crimson Destiny,Hindi,Thriller,S. S. Rajamouli,2022,6.4,124.5,201.13
+MOV0451,Fierce Pulse: Chapter 2,Kannada,Action,Sanjay Leela Bhansali,2018,5.3,8.76,5.18
+MOV0452,The Eternal Oath: Untold Story,Tamil,Thriller,Imtiaz Ali,2008,,17.23,
+MOV0453,Rising Shadow II,Telugu,Horror,Sukumar,2002,7.3,28.55,110.75
+MOV0454,The Mystic Mirage: Untold Story,Marathi,Romance,Christopher Nolan,2020,7.4,3.53,1.77
+MOV0455,Hidden Mirage: Untold Story,Hindi,Romance,Denis Villeneuve,2008,8.3,80.7,384.87
+MOV0456,Broken Labyrinth: Chapter 2,Telugu,Comedy,S. S. Rajamouli,2013,5.9,24.9,
+MOV0457,Forgotten Pulse: The Beginning,Hindi,Comedy,Vishal Bhardwaj,2018,6.4,17.68,20.92
+MOV0458,Secret Rebellion: Rise,Telugu,Sci-Fi,,2006,4.8,28.71,12.9
+MOV0459,The Electric Chronicles: Chapter 2,Hindi,Drama,Imtiaz Ali,2015,8.6,85.65,
+MOV0460,Wild Empire: Untold Story,Hindi,Thriller,Vishal Bhardwaj,2015,6.7,37.03,53.61
+MOV0461,Brave Whisper,Hindi,Drama,Christopher Nolan,2000,7.5,9.99,33.4
+MOV0462,Secret Sands,Tamil,Adventure,Sanjay Leela Bhansali,2003,7.6,49.17,51.5
+MOV0463,Final Vengeance: The Beginning,Malayalam,Crime,Nag Ashwin,2003,8.5,5.21,31.11
+MOV0464,The Secret Destiny: Rise,Tamil,Action,Sanjay Leela Bhansali,2006,5.5,5.3,8.25
+MOV0465,Distant Kingdom: Untold Story,Bengali,Comedy,Denis Villeneuve,2007,7.5,28.42,50.06
+MOV0466,The Distant Horizon: Rise,Telugu,Crime,Sanjay Leela Bhansali,2016,6.6,48.84,58.76
+MOV0467,Secret Labyrinth II,Hindi,Action,Prashanth Neel,2004,9.3,30.98,59.46
+MOV0468,The Golden Labyrinth II,English,Thriller,Prashanth Neel,2006,5.5,537.46,464.41
+MOV0469,Distant Echoes: Reloaded,Hindi,Crime,Karthik Subbaraj,2019,8.1,24.69,51.73
+MOV0470,Last Empire: The Beginning,Bengali,Action,Denis Villeneuve,2019,,4.11,5.46
+MOV0471,Endless Crown,Hindi,Comedy,Karthik Subbaraj,2003,7.0,34.39,33.72
+MOV0472,The Endless Promise: Chapter 2,Bengali,Drama,Nag Ashwin,2005,6.7,7.52,11.68
+MOV0473,The Golden Horizon: The Beginning,Hindi,Crime,Nag Ashwin,2006,,36.97,42.73
+MOV0474,Last Odyssey: Chapter 2,,Biography,Lokesh Kanagaraj,2017,6.9,,1331.06
+MOV0475,The Lost Pulse: The Beginning,Tamil,Crime,Denis Villeneuve,2004,4.6,29.04,19.08
+MOV0476,Lost Empire II,Punjabi,Thriller,Imtiaz Ali,2019,8.2,13.48,40.6
+MOV0477,The Grand Dawn: Untold Story,,Sci-Fi,Ayan Mukerji,2002,7.9,5.0,17.16
+MOV0478,Electric Throne: Untold Story,Tamil,Sci-Fi,Sriram Raghavan,2006,7.4,44.01,135.99
+MOV0479,Silent Miracle Returns,Bengali,Drama,Rajkumar Hirani,2026,5.1,13.54,14.92
+MOV0480,Fierce Destiny: The Beginning,Tamil,Sci-Fi,Zoya Akhtar,2021,5.3,102.25,129.23
+MOV0481,Mystic Labyrinth II,Tamil,Action,Sanjay Leela Bhansali,2013,4.2,93.58,49.82
+MOV0482,Eternal Shadow,Malayalam,Comedy,Imtiaz Ali,2006,7.2,10.78,26.05
+MOV0483,Rising Legacy Returns,Telugu,Drama,S. S. Rajamouli,2004,4.8,119.99,163.07
+MOV0484,The Grand Rebellion Returns,Tamil,Action,Gautham Vasudev Menon,2021,4.4,186.85,47.72
+MOV0485,Burning Conspiracy,Tamil,Action,Mani Ratnam,2004,8.3,33.91,84.68
+MOV0486,Rising Storm,Marathi,Comedy,Lokesh Kanagaraj,2022,7.6,13.37,55.18
+MOV0487,Golden Labyrinth II,Hindi,Drama,Sanjay Leela Bhansali,2001,6.2,7.37,7.16
+MOV0488,Royal Echoes: Chapter 2,Hindi,Romance,Lijo Jose Pellissery,2026,6.4,9.65,8.56
+MOV0489,Midnight Destiny,Bengali,Action,Sanjay Leela Bhansali,2020,3.5,5.55,2.07
+MOV0490,Midnight Eclipse,,Drama,S. S. Rajamouli,2021,7.8,504.43,335.31
+MOV0491,Blazing Promise: Untold Story,Telugu,Thriller,Prashanth Neel,2005,5.7,22.71,26.38
+MOV0492,Grand Destiny,Tamil,Romance,Kabir Khan,2014,7.0,34.44,52.21
+MOV0493,The Forgotten Empire: The Beginning,Hindi,Drama,Sriram Raghavan,2020,3.4,31.71,16.88
+MOV0494,Grand Chronicles,Hindi,Comedy,Denis Villeneuve,2009,7.9,10.04,23.74
+MOV0495,Sacred Rebellion: Rise,Telugu,Horror,,2022,,9.63,5.96
+MOV0496,The Brave Conspiracy: The Beginning,,Comedy,Imtiaz Ali,2025,4.8,5.0,4.85
+MOV0497,Royal Chronicles: The Beginning,Tamil,Drama,Lijo Jose Pellissery,2023,6.2,11.73,19.16
+MOV0498,Final Empire: Reloaded,Hindi,Action,Ayan Mukerji,2006,5.8,33.52,26.85
+MOV0499,Grand Labyrinth: Rise,Punjabi,Horror,Karthik Subbaraj,2004,8.0,11.13,26.92
+MOV0500,Shadow Promise: Rise,Punjabi,Action,Christopher Nolan,2000,6.1,11.49,14.45
+MOV0501,Eternal Conspiracy: Untold Story,Malayalam,Horror,Rajkumar Hirani,2012,8.4,5.79,7.65
+MOV0502,Shadow Symphony,Tamil,Thriller,Vishal Bhardwaj,2020,7.0,32.6,58.25
+MOV0503,Electric Vengeance Returns,Hindi,Crime,Ayan Mukerji,2025,7.8,46.42,67.93
+MOV0504,Lost Legacy: Reloaded,Kannada,Romance,Vishal Bhardwaj,2017,6.6,4.11,8.75
+MOV0505,Sacred Promise: Chapter 2,Malayalam,Adventure,Trivikram Srinivas,2012,8.3,10.87,18.17
+MOV0506,Eternal Crown: Untold Story,Hindi,Drama,Karthik Subbaraj,2020,5.1,57.86,22.41
+MOV0507,Dark Oath: Reloaded,Marathi,,Nag Ashwin,2020,6.7,7.07,11.66
+MOV0508,The Shattered Storm,English,Drama,Christopher Nolan,2017,6.1,389.88,539.91
+MOV0509,Royal Fortress: Reloaded,Bengali,Thriller,Ayan Mukerji,2004,8.4,14.58,
+MOV0510,Shadow Shadow,Malayalam,Comedy,Gautham Vasudev Menon,2012,8.5,18.07,59.7
+MOV0511,Last Sands: Chapter 2,Tamil,Horror,Denis Villeneuve,2003,6.6,33.99,72.41
+MOV0512,The Forgotten Empire,Telugu,Adventure,Lokesh Kanagaraj,2016,4.9,10.76,5.14
+MOV0513,Final Miracle: Reloaded,Marathi,Romance,Imtiaz Ali,2002,7.2,4.57,4.63
+MOV0514,The Fallen Empire: Chapter 2,English,,Gautham Vasudev Menon,2016,4.4,802.7,517.72
+MOV0515,Forgotten Labyrinth: Reloaded,Hindi,Thriller,Shoojit Sircar,2010,8.7,62.45,80.29
+MOV0516,Golden Crossroads,Hindi,Romance,Imtiaz Ali,2020,6.0,11.53,20.31
+MOV0517,The Crimson Journey: The Beginning,Telugu,Drama,Rishab Shetty,2019,6.6,38.14,56.86
+MOV0518,Lost Horizon,Kannada,,Ayan Mukerji,2022,5.7,12.52,6.58
+MOV0519,The Crimson Whisper Returns,Punjabi,Drama,Vetrimaaran,2020,5.4,7.76,4.46
+MOV0520,The Final Storm: Untold Story,Hindi,Drama,Gautham Vasudev Menon,2025,7.6,56.62,207.81
+MOV0521,Last Sands,Tamil,Drama,Sukumar,2003,6.4,18.99,66.37
+MOV0522,Frozen Crown: Untold Story,Telugu,Drama,Ayan Mukerji,2001,6.7,15.38,30.26
+MOV0523,Grand Shadow: Reloaded,Bengali,Action,Lijo Jose Pellissery,2019,5.3,20.96,17.41
+MOV0524,Fierce Legacy Returns,English,Action,S. S. Rajamouli,2015,7.7,363.47,472.89
+MOV0525,Frozen Mirage,English,Adventure,Gautham Vasudev Menon,2017,7.8,769.49,1944.61
+MOV0526,Distant Crown,Telugu,Thriller,Sukumar,2007,6.3,142.74,188.38
+MOV0527,Secret Kingdom,Telugu,Drama,Lokesh Kanagaraj,2002,8.2,25.94,17.44
+MOV0528,Grand Destiny II,Hindi,Comedy,Sanjay Leela Bhansali,2008,6.5,35.59,91.91
+MOV0529,Silent Labyrinth Returns,Hindi,Action,Nag Ashwin,2019,7.6,30.82,125.36
+MOV0530,The Forgotten Frontier Returns,English,Crime,Jeethu Joseph,2005,4.5,698.47,827.01
+MOV0531,Frozen Legacy,Kannada,Romance,Nag Ashwin,2009,7.1,31.98,23.92
+MOV0532,Fierce Oath: Untold Story,Punjabi,Action,Rajkumar Hirani,2020,6.2,29.77,24.1
+MOV0533,The Final Symphony: Chapter 2,Punjabi,Drama,S. S. Rajamouli,2009,6.8,6.58,2.79
+MOV0534,Midnight Miracle,Tamil,Horror,Gautham Vasudev Menon,2012,6.7,5.57,21.79
+MOV0535,The Blazing Rebellion: Reloaded,Kannada,Crime,Gautham Vasudev Menon,2016,6.8,6.2,6.98
+MOV0536,Electric Pulse Returns,Bengali,Thriller,Christopher Nolan,2008,7.4,10.52,77.9
+MOV0537,Eternal Pulse,English,Comedy,Vetrimaaran,2016,5.9,672.26,2500.0
+MOV0538,Distant Sands,Hindi,Action,Ayan Mukerji,2023,7.3,21.22,18.76
+MOV0539,The Secret Destiny: The Beginning,Telugu,Adventure,Ayan Mukerji,2008,8.2,32.08,38.77
+MOV0540,Midnight Whisper II,Hindi,Drama,Prashanth Neel,2008,4.8,15.29,16.83
+MOV0541,Secret Throne: The Beginning,Bengali,Crime,Sukumar,2000,5.6,10.18,3.39
+MOV0542,Wild Chronicles Returns,Tamil,Comedy,Nag Ashwin,2001,5.6,31.68,24.79
+MOV0543,Royal Mirage: Chapter 2,Hindi,Comedy,Sukumar,2015,5.2,133.66,87.05
+MOV0544,Secret Miracle,Malayalam,Thriller,Prashanth Neel,2000,6.0,9.41,36.42
+MOV0545,Fallen Destiny,Tamil,Drama,Denis Villeneuve,2009,7.9,6.45,
+MOV0546,Shadow Throne: Chapter 2,Telugu,Action,Sukumar,2017,8.5,321.34,541.69
+MOV0547,Distant Crossroads,Hindi,Drama,Vishal Bhardwaj,2025,6.7,74.69,68.68
+MOV0548,Silent Legacy,Malayalam,Action,Sriram Raghavan,2007,6.2,42.85,93.81
+MOV0549,Final Crossroads: The Beginning,Tamil,Romance,Anurag Kashyap,2020,7.6,12.38,15.2
+MOV0550,Silent Conspiracy Returns,Kannada,Drama,S. S. Rajamouli,2010,3.5,8.54,4.05
